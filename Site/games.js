@@ -1,4 +1,5 @@
 var games = [
+    {name: "Zaluea Skies", path: "games/zaluea-skies/index.html"},
     {name: "Flappy Bird", path: "games/flappybird/index.html"}
 ];
 

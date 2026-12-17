@@ -1,4 +1,5 @@
 var updates = [
+    {message: "New game: Zaluea Skies, a cinematic 3D glider simulator made for phones. Find it in Games."},
     {message: "Welcome to the 3rd official release of Andyum!"}
 ];
 var updatespage = document.getElementById("updatespage");
