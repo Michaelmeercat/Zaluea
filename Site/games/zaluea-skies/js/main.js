@@ -349,10 +349,10 @@ async function start(hotData) {
     ui.combo.classList.remove('on');
     hintQueue = [];
     if (!tutorialDone) {
-      hintQueue.push({ t: 6, text: 'Drag anywhere to steer: up to climb, down to dive', untilInput: true });
-      if (kind === 'gates') hintQueue.push({ t: 4.5, text: 'Fly through the glowing wind gates for speed and points' });
-      hintQueue.push({ t: 4.5, text: 'Climbing costs speed. Dive to gain it back' });
-      hintQueue.push({ t: 5, text: 'Air rises under the clouds: circle there to climb' });
+      hintQueue.push({ t: 6, text: 'Drag to steer: up climbs, down dives', untilInput: true });
+      if (kind === 'gates') hintQueue.push({ t: 4.5, text: 'Fly through the glowing gates for speed' });
+      hintQueue.push({ t: 4.5, text: 'Climbing costs speed, diving earns it' });
+      hintQueue.push({ t: 5, text: 'Circle under clouds to ride rising air' });
     } else if (kind === 'free') {
       hintQueue.push({ t: 4, text: 'Free flight: no gates, no score, just the sky' });
     }
