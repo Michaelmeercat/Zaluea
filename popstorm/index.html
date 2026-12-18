@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>POPSTORM</title>
+    <meta name="claude:search" content="POPSTORM is a 3D balloon-popping sky shooter made for phones. You drag to fly a jet-powered porcupine over floating islands while quills fire on their own, popping waves of cartoon balloons, rescuing sheep and beating balloon bosses. Earn confetti and stars, then buy weapon upgrades in the Workshop. A bright, kid-friendly arcade shoot-'em-up in the spirit of flying balloon-popping games." />
+    <meta name="theme-color" content="#8fd0f7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #8fd0f7; overflow: hidden; }
+      #boot { position: fixed; inset: 0; display: grid; place-content: center; gap: 12px; text-align: center; font: 600 18px/1.4 system-ui, sans-serif; color: #2b2140; padding: 24px; }
+      #boot .spin { width: 44px; height: 44px; margin: 0 auto; border-radius: 50%; border: 6px solid #fff; border-top-color: #ff4d6d; animation: s 0.8s linear infinite; }
+      @keyframes s { to { transform: rotate(360deg); } }
+      #boot.err .spin { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="gl"></canvas>
+      <div id="touch"></div>
+      <div id="labels"></div>
+    </div>
+    <div id="boot"><div class="spin"></div><div>Inflating balloons…</div></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

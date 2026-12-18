@@ -1,4 +1,5 @@
 var updates = [
+    {message: "New game: Popstorm! Fly through the sky, pop balloons, upgrade your gear and beat Big Bobbina. Made for phones."},
     {message: "Welcome to the 3rd official release of Andyum!"}
 ];
 var updatespage = document.getElementById("updatespage");
